@@ -58,7 +58,7 @@ plot(RFUKdate[84:148], riverflowUK$Data[84:148], type = "l", main = "Une année"
 # Plan du cours
 
 |   | Chapitre | Ce que vous saurez faire |
-|------------------------|------------------------|------------------------|
+|---|------------------------|------------------------|
 | **1** | Introduction et concepts essentiels | Caractériser un processus stochastique, lire une ACF |
 | **2** | Processus ARMA stationnaires | Identifier, estimer et valider un ARMA |
 | **3** | Racines unitaires | Tester la non-stationnarité, choisir la spécification du test |

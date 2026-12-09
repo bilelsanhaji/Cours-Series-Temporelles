@@ -120,3 +120,5 @@ Thumbs.db
 # ce qui fait échouer le contrôle d'autonomie du script de publication.
 README.html
 01-Slides/generer-version-etudiant.R
+
+**/*.quarto_ipynb
